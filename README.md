@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/swaran-nani022/LeetCode/tree/master/0292-nim-game) |
 | [3536-maximum-product-of-two-digits](https://github.com/swaran-nani022/LeetCode/tree/master/3536-maximum-product-of-two-digits) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/swaran-nani022/LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/swaran-nani022/LeetCode/tree/master/3857-minimum-cost-to-split-into-ones) |
 ## String
 |  |
 | ------- |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/swaran-nani022/LeetCode/tree/master/0022-generate-parentheses) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/swaran-nani022/LeetCode/tree/master/3857-minimum-cost-to-split-into-ones) |
 ## Backtracking
 |  |
 | ------- |
